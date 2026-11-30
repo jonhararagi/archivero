@@ -1,3 +1,16 @@
+## Continuidad · renovación visual móvil integrada en main · 2026-11-30
+
+- Integración confirmada: PR #19 `feat(ui): refresh Archivero mobile library experience`, squash merge `6a0ac4d4ef66ae11443402762564bce252a00788`.
+- Base de trabajo: `main` `1ed9524408b46c6657c055b93bf4470bcd024e34`; rama: `feature/archivero-library-visual-refresh-001`; HEAD validado: `caaff1879661b5434319fe2347f5a8c78a7ef1fb`.
+- CI PR [#308](https://github.com/jonhararagi/archivero/actions/runs/45098148875): **PASS** en `testDebugUnitTest`, `assembleDebug`, verificación de firma y publicación de APK. APK SHA-256 `ffe07d21f0c23391853a190b2a5d7ea5dfa591be14f8a6514aca1b14bc9f05bc`; certificado SHA-256 `04a9b5a0be458dacecf9e8dd44ad70891896f6e1f2bfa3cab2eec9aa9f38f308`; artefacto ID `14784261508`, 20.762.043 bytes, digest ZIP `e5c38b54285c78a5d66aeb18a640ff8b3da4e21a5d5b6e597de24f8ee9172db2`.
+- Presentación integrada: Capibara kawaii como tema inicial de instalaciones nuevas (sin sobrescribir preferencias guardadas), Ciberpunk y otras paletas conservadas, mascota en encabezado, fichas y miniaturas mayores, filtros en filas aptas para móvil y herramientas avanzadas plegables con scroll propio.
+- No se alteraron el esquema del catálogo, claves de preferencias existentes, SAF, permisos, caché, archivos originales ni dependencias. Las cinco secciones inferiores, fichas, favoritos, relaciones, auditorías, papelera, importación/exportación, limpieza y reproductores permanecen disponibles.
+- CI posterior al merge [#309](https://github.com/jonhararagi/archivero/actions/runs/46364409275): ejecución sobre `6a0ac4d4ef66ae11443402762564bce252a00788`, pendiente al momento de escribir este checkpoint. No confundir CI con prueba instrumentada o prueba física.
+- PR #7 permanece abierta y separada: `test/archivero-android-api-compatibility-001`, HEAD `8101a04e77d869427b5b3a3d46abc18636bdf9da`.
+- Verificación física en Xiaomi `24116RACCG` (8 GB RAM) y pruebas instrumentadas: pendientes.
+
+---
+
 ## Continuidad · renovación visual móvil de Biblioteca · 2026-11-22
 
 - Base real de `main`: `1ed9524408b46c6657c055b93bf4470bcd024e34`. La PR #18 de caché de miniaturas ya está fusionada; PR #7 sigue separada para compatibilidad Android API 26/35.

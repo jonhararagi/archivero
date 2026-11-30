@@ -1,3 +1,14 @@
+## Renovación visual móvil · Biblioteca digital integrada · 2026-11-30
+
+- La PR #19 se fusionó mediante squash en `main`: commit `6a0ac4d4ef66ae11443402762564bce252a00788`. HEAD validado de la rama: `caaff1879661b5434319fe2347f5a8c78a7ef1fb`.
+- CI de la PR [#308](https://github.com/jonhararagi/archivero/actions/runs/45098148875) terminó **PASS** sobre ese HEAD: `testDebugUnitTest`, `assembleDebug`, verificación de firma y publicación de APK.
+- APK SHA-256: `ffe07d21f0c23391853a190b2a5d7ea5dfa591be14f8a6514aca1b14bc9f05bc`. Certificado SHA-256: `04a9b5a0be458dacecf9e8dd44ad70891896f6e1f2bfa3cab2eec9aa9f38f308`, coincidente con el keystore de CI.
+- Artefacto `archivero-debug-apk`, ID `14784261508`, tamaño ZIP 20.762.043 bytes, digest ZIP SHA-256 `e5c38b54285c78a5d66aeb18a640ff8b3da4e21a5d5b6e597de24f8ee9172db2`.
+- La presentación visual prioriza la Biblioteca local y las miniaturas, con controles adaptados a móvil. Se conservan herramientas avanzadas, metadatos, SAF, caché, importación/exportación, limpieza y reproductores.
+- La CI posterior al merge [#309](https://github.com/jonhararagi/archivero/actions/runs/46364409275) se ejecuta sobre el commit integrado; su resultado queda pendiente de la finalización de ese workflow. Prueba física en Xiaomi: pendiente.
+
+---
+
 ## Renovación visual móvil · Biblioteca digital · 2026-11-22
 
 - Se actualiza la presentación de la Biblioteca para priorizar miniaturas, fichas más legibles y cuadrícula adaptable a pantallas de teléfono.

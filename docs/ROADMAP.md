@@ -4,14 +4,14 @@
 
 **Principio de seguridad:** Archivero administra referencias, metadatos y vistas de los archivos. Ninguna operación de catálogo, clasificación, análisis, reparación o copia de seguridad del índice debe modificar el contenido de los archivos originales. Las acciones físicas de archivo deben ser explícitas, confirmadas y recuperables cuando el proveedor lo permita.
 
-## Estado de la consolidación · actualizado 2026-11-22
+## Estado de la consolidación · actualizado 2026-11-30
 
-- `main` está en el commit integrado `1ed9524408b46c6657c055b93bf4470bcd024e34`.
-- PR #8 (accesos rápidos), #16 (hoja de ruta), #17 (reconciliación de seguridad, importación/exportación y paginación) y #18 (caché persistente de miniaturas) están fusionadas.
+- `main` contiene la renovación visual de la PR #19 mediante squash commit `6a0ac4d4ef66ae11443402762564bce252a00788`.
+- PR #8 (accesos rápidos), #16 (hoja de ruta), #17 (reconciliación de seguridad, importación/exportación y paginación), #18 (caché persistente de miniaturas) y #19 (renovación visual móvil de la Biblioteca) están fusionadas.
 - Los cambios útiles de PR #9 a #14 quedaron incluidos y verificados dentro de la integración de PR #17. PR #15 se cerró como duplicada de la solución de exportación ya integrada. Las ramas de respaldo se conservaron.
 - PR #7 sigue abierta y separada para validar compatibilidad instrumentada API 26/35. Su último intento conocido falló en API 35; no se atribuye esa falla a la aplicación sin evidencia reproducible.
 - La CI posterior al merge de PR #18 sobre `main`, ejecución [#44634613436](https://github.com/jonhararagi/archivero/actions/runs/44634613436), terminó PASS: pruebas JVM, compilación, firma, SHA-256 y publicación de APK.
-- La renovación visual móvil está en `feature/archivero-library-visual-refresh-001`; se conserva fuera de `main` hasta completar CI y revisión.
+- La renovación visual móvil de Biblioteca está integrada por PR #19. CI de PR [#308](https://github.com/jonhararagi/archivero/actions/runs/45098148875) terminó PASS; la CI posterior al merge [#309](https://github.com/jonhararagi/archivero/actions/runs/46364409275) continúa en progreso.
 - La CI no sustituye las pruebas instrumentadas ni la validación física en el Xiaomi objetivo.
 
 Este documento es una hoja de ruta. Los elementos de las siguientes etapas son propuestas hasta que sus cambios estén implementados, probados y fusionados.
