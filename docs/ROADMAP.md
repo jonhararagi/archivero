@@ -11,7 +11,9 @@
 - Los cambios útiles de PR #9 a #14 quedaron incluidos y verificados dentro de la integración de PR #17. PR #15 se cerró como duplicada de la solución de exportación ya integrada. Las ramas de respaldo se conservaron.
 - PR #7 sigue abierta y separada para validar compatibilidad instrumentada API 26/35. Su último intento conocido falló en API 35; no se atribuye esa falla a la aplicación sin evidencia reproducible.
 - La CI posterior al merge de PR #18 sobre `main`, ejecución [#44634613436](https://github.com/jonhararagi/archivero/actions/runs/44634613436), terminó PASS: pruebas JVM, compilación, firma, SHA-256 y publicación de APK.
-- La renovación visual móvil de Biblioteca está integrada por PR #19. CI de PR [#308](https://github.com/jonhararagi/archivero/actions/runs/45098148875) terminó PASS; la CI posterior al merge [#309](https://github.com/jonhararagi/archivero/actions/runs/46364409275) continúa en progreso.
+- La renovación visual móvil de Biblioteca está integrada por PR #19. Las CI posteriores al merge [#309](https://github.com/jonhararagi/archivero/actions/runs/46364409275) y [#310](https://github.com/jonhararagi/archivero/actions/runs/46364606537) terminaron **PASS**: pruebas JVM, compilación APK, verificación individual de firma/SHA-256 y publicación. Los hashes de APK, certificados y artefactos están registrados en `CHANGELOG.md` y `docs/CONTINUITY.md`.
+- Las dos ejecuciones iniciales de `main` compitieron por una caché de keystore vacía: #309 sembró la clave `a2680e25…`, mientras #310, ya en curso, usó `2afcfd14…`. No son firmas intercambiables. El siguiente workflow debe comprobar la reutilización de la clave cacheada de #309 antes de declarar estable el canal de APK debug.
+- La CI no sustituye las pruebas instrumentadas ni la validación física en el Xiaomi objetivo.
 - La CI no sustituye las pruebas instrumentadas ni la validación física en el Xiaomi objetivo.
 
 Este documento es una hoja de ruta. Los elementos de las siguientes etapas son propuestas hasta que sus cambios estén implementados, probados y fusionados.
